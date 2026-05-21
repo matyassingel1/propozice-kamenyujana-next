@@ -1,0 +1,2 @@
+:HL["/propozice-kamenyujana-next/_next/static/chunks/0__s.b_5x~mqj.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"n3V_Hc1tFBdW8dN3kr02u"}
